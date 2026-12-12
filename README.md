@@ -12,4 +12,4 @@ Open [the workbook](models/customer-churn-analysis.xlsx) in Excel, [the dashboar
 
 ## Context
 
-MBA group coursework involving Gayathri S. The original report credits the team; this repository does not claim sole authorship. The packaged analytical files retain their original embedded data.
+MBA coursework.The packaged analytical files retain their original embedded data.
